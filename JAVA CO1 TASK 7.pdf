@@ -1,0 +1,422 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 11 0 R 14 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Annots [ 5 0 R ]
+/Contents 6 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 8 0 R
+/F2 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057sraghul673\055ship\055it\057CSA0907)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 107.0132 704.2098 301.3676 715.4898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/Length 3442
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 284.9618 23 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 48 777.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL 64.6858 0 Td (Q7 \226 Override Behaviour and Use Polymorphism) Tj T* -64.6858 0 Td ET
+Q
+Q
+q
+1 0 0 1 48 747.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (4 Marks | Bloom\222s Level: K4 \226 Analyse) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 702.2898 cm
+q
+BT 1 0 0 1 0 30.2 Tm 13.2 TL /F2 9.4 Tf 0 0 0 rg (Name:) Tj /F1 9.4 Tf ( S RAGHUL) Tj  T* /F2 9.4 Tf (Register Number:) Tj /F1 9.4 Tf ( 1924260065) Tj  T* /F2 9.4 Tf (GitHub Link:) Tj /F1 9.4 Tf ( ) Tj 0 0 1 rg (https://github.com/sraghul673-ship-it/CSA0907) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 689.2898 cm
+Q
+q
+1 0 0 1 48 659.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (1. Introduction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 613.6898 cm
+q
+BT 1 0 0 1 0 30.2 Tm 13.2 TL /F1 9.4 Tf 0 0 0 rg (Polymorphism means \223one name, many forms\224. In Java, the same method name can perform different tasks depending) Tj T* (on its parameters or the actual object. Java supports ) Tj /F2 9.4 Tf (compile-time polymorphism) Tj /F1 9.4 Tf ( through method overloading and) Tj T* /F2 9.4 Tf (runtime polymorphism) Tj /F1 9.4 Tf ( through method overriding. The following hospital-management example demonstrates both.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 583.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (2. Java Program) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 44.48976 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 526.1 Tm /F3 7.1 Tf 8.6 TL (class Hospital {) Tj T* (    int patientId;) Tj T*  T* (    Hospital\(int id\) {) Tj T* (        patientId = id;) Tj T* (    }) Tj T*  T* (    // Parent-class method) Tj T* (    void calculateFee\(\) {) Tj T* (        System.out.println\("General Hospital Fee: Rs.500"\);) Tj T* (    }) Tj T*  T* (    // Overloaded method: compile-time polymorphism) Tj T* (    void calculateFee\(int days\) {) Tj T* (        System.out.println\("Total Fee: Rs." + \(500 * days\)\);) Tj T* (    }) Tj T*  T* (    // A final method cannot be overridden) Tj T* (    final void hospitalRules\(\) {) Tj T* (        System.out.println\("Follow Hospital Rules"\);) Tj T* (    }) Tj T*  T* (    // Compare Hospital objects using patientId) Tj T* (    @Override) Tj T* (    public boolean equals\(Object obj\) {) Tj T* (        if \(this == obj\) return true;) Tj T* (        if \(!\(obj instanceof Hospital\)\) return false;) Tj T*  T* (        Hospital h = \(Hospital\) obj;) Tj T* (        return patientId == h.patientId;) Tj T* (    }) Tj T*  T* (    // Equal objects must have the same hash code) Tj T* (    @Override) Tj T* (    public int hashCode\(\) {) Tj T* (        return Integer.hashCode\(patientId\);) Tj T* (    }) Tj T* (}) Tj T*  T* (class GeneralWard extends Hospital {) Tj T* (    GeneralWard\(int id\) {) Tj T* (        super\(id\);) Tj T* (    }) Tj T*  T* (    @Override) Tj T* (    void calculateFee\(\) {) Tj T* (        System.out.println\("General Ward Fee: Rs.500"\);) Tj T* (    }) Tj T* (}) Tj T*  T* (class ICU extends Hospital {) Tj T* (    ICU\(int id\) {) Tj T* (        super\(id\);) Tj T* (    }) Tj T*  T* (    @Override) Tj T* (    void calculateFee\(\) {) Tj T* (        System.out.println\("ICU Fee: Rs.2000"\);) Tj T* (    }) Tj T* (}) Tj T*  T* (public class Main {) Tj T* ET
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+262.6378 17 70 14 re
+f*
+Q
+
+endstream
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 13 0 R
+/F2 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 4823
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 284.9618 23 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 48 617.2898 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 173.5 Tm /F3 7.1 Tf 8.6 TL (    public static void main\(String[] args\) {) Tj T*  T* (        // Parent-type array stores child-class objects) Tj T* (        Hospital[] h = {) Tj T* (            new GeneralWard\(101\),) Tj T* (            new ICU\(102\)) Tj T* (        };) Tj T*  T* (        // Runtime polymorphism / dynamic method dispatch) Tj T* (        for \(Hospital obj : h\) {) Tj T* (            obj.calculateFee\(\);) Tj T* (        }) Tj T*  T* (        // Compile-time polymorphism: overloaded method) Tj T* (        h[0].calculateFee\(3\);) Tj T*  T* (        // Object-method demonstration) Tj T* (        System.out.println\(h[0].equals\(h[1]\)\);) Tj T* (        System.out.println\(h[0].hashCode\(\)\);) Tj T* (    }) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 48 587.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (3. Expected Output) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 538.2898 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 35.9 Tm /F3 7.1 Tf 8.6 TL (General Ward Fee: Rs.500) Tj T* (ICU Fee: Rs.2000) Tj T* (Total Fee: Rs.1500) Tj T* (false) Tj T* (101) Tj T* ET
+Q
+q
+1 0 0 1 48 508.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (4. Explanation of Polymorphism) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 449.4898 cm
+q
+BT 1 0 0 1 0 43.4 Tm 13.2 TL /F2 9.4 Tf 0 0 0 rg (a\) Compile-time polymorphism \(method overloading\):) Tj /F1 9.4 Tf ( The Hospital class contains two methods named) Tj T* (calculateFee\(\). One has no parameter and the other accepts an integer representing the number of days. The compiler) Tj T* (selects the correct method based on the arguments supplied. For example, calculateFee\(3\) selects the method with the) Tj T* (integer parameter and calculates 500 \327 3 = Rs.1500.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 402.8898 cm
+q
+BT 1 0 0 1 0 30.2 Tm 13.2 TL /F2 9.4 Tf 0 0 0 rg (b\) Runtime polymorphism \(method overriding\):) Tj /F1 9.4 Tf ( GeneralWard and ICU both provide their own implementation of) Tj T* (calculateFee\(\), which is declared in Hospital. The parent-type array Hospital[] can store objects of both child classes.) Tj T* (When obj.calculateFee\(\) is called, Java executes the method belonging to the actual object at runtime.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 372.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (5. Dynamic Dispatch Trace) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 349.6898 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 10.1 Tm /F3 7.1 Tf 8.6 TL (Hospital obj = new ICU\(102\);) Tj T* (obj.calculateFee\(\);) Tj T* ET
+Q
+q
+1 0 0 1 48 274.6898 cm
+q
+BT 1 0 0 1 0 56.6 Tm 13.2 TL /F1 9.4 Tf 0 0 0 rg (Step 1: The reference variable obj has the parent type Hospital.) Tj  T* (Step 2: The actual object created is ICU.) Tj  T* (Step 3: Java checks the actual object type when the overridden method is called.) Tj  T* (Step 4: The calculateFee\(\) method in ICU is executed.) Tj  T* /F2 9.4 Tf (Result:) Tj /F1 9.4 Tf ( ICU Fee: Rs.2000.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 244.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (6. Role of Important Java Keywords and Object Methods) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 212.2898 cm
+q
+BT 1 0 0 1 0 17 Tm 13.2 TL /F2 9.4 Tf 0 0 0 rg (@Override:) Tj /F1 9.4 Tf ( This annotation tells the compiler that the method is intended to override a method from the parent class. It) Tj T* (helps detect mistakes such as an incorrect method name or parameter list.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 178.8898 cm
+q
+BT 1 0 0 1 0 17 Tm 13.2 TL /F2 9.4 Tf 0 0 0 rg (final:) Tj /F1 9.4 Tf ( When applied to a method, final prevents child classes from overriding it. In this program, hospitalRules\(\) is final,) Tj T* (so GeneralWard and ICU cannot provide a different implementation of that method.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 145.4898 cm
+q
+BT 1 0 0 1 0 17 Tm -0.107851 Tw 13.2 TL /F2 9.4 Tf 0 0 0 rg (equals\(\):) Tj /F1 9.4 Tf ( This method checks whether two objects are equal. The Hospital class overrides equals\(\) to compare patientId) Tj T* 0 Tw (values. In this program, the IDs are 101 and 102, so the comparison returns false.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 98.88976 cm
+q
+BT 1 0 0 1 0 30.2 Tm 13.2 TL /F2 9.4 Tf 0 0 0 rg (hashCode\(\):) Tj /F1 9.4 Tf ( This method returns an integer hash value for an object. It is useful in hash-based collections such as) Tj T* (HashMap and HashSet. The equals\(\) and hashCode\(\) methods must follow the rule that equal objects have the same) Tj T* (hash code. Here, hashCode\(\) is based on patientId, so the first object's hash code is 101.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 68.88976 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (7. Conclusion) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+262.6378 17 70 14 re
+f*
+Q
+
+endstream
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 16 0 R
+/F2 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 723
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 284.9618 23 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 48 745.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 43.4 Tm /F1 9.4 Tf 13.2 TL (Method overloading demonstrates compile-time polymorphism, while method overriding demonstrates runtime) Tj T* (polymorphism. A parent-type array makes it possible to call overridden methods on different child objects. The) Tj T* (@Override annotation helps verify overriding, final prevents further overriding, and equals\(\) and hashCode\(\) support) Tj T* (object comparison and hash-based storage.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+262.6378 17 70 14 re
+f*
+Q
+
+endstream
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000127 00000 n 
+0000000176 00000 n 
+0000000436 00000 n 
+0000000657 00000 n 
+0000004151 00000 n 
+0000004258 00000 n 
+0000004365 00000 n 
+0000004477 00000 n 
+0000004583 00000 n 
+0000004840 00000 n 
+0000009716 00000 n 
+0000009824 00000 n 
+0000010081 00000 n 
+0000010856 00000 n 
+trailer
+<<
+/Size 17
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+10964
+%%EOF
